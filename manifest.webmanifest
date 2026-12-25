@@ -1,0 +1,26 @@
+{
+  "name": "TRANG HỌC 한국어 · Trung cấp 3",
+  "short_name": "Trung cấp 3",
+  "description": "Kho bài tập Tiếng Hàn Trung cấp 3 (10 bài × 3 kỹ năng: Từ vựng, Ngữ pháp, Đọc hiểu).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EDF9FA",
+  "theme_color": "#0E7490",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
