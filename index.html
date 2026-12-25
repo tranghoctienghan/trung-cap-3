@@ -127,36 +127,6 @@
   }
   .theme-btn:hover { border-color: var(--primary); color: var(--primary); }
 
-  .level-strip {
-    display: flex;
-    gap: 6px;
-    overflow-x: auto;
-    padding-bottom: 2px;
-    scrollbar-width: thin;
-  }
-  .lvl-pill {
-    flex: 0 0 auto;
-    text-decoration: none;
-    min-height: 38px;
-    padding: 0 12px;
-    display: inline-flex;
-    align-items: center;
-    border-radius: 999px;
-    border: 1px solid var(--card-border);
-    background: var(--card);
-    color: var(--ink-soft);
-    font-size: 13px;
-    font-weight: 600;
-    transition: all 0.15s ease;
-  }
-  .lvl-pill:hover { border-color: var(--primary); color: var(--primary); }
-  .lvl-pill.active {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: #FFFFFF;
-  }
-  [data-theme="dark"] .lvl-pill.active { color: #09151B; }
-
   .container {
     max-width: 960px;
     margin: 0 auto;
@@ -311,11 +281,11 @@
     .hub-header { position: relative; }
     .part-list { grid-template-columns: 1fr; }
     .lesson-grid { grid-template-columns: 1fr; }
-    .lvl-pill, .theme-btn { min-height: 44px; }
+    .theme-btn { min-height: 44px; }
     .part-btn { min-height: 52px; }
   }
   @media print {
-    .hub-header, .theme-btn, .level-strip { display: none !important; }
+    .hub-header, .theme-btn { display: none !important; }
     body { background: #FFFFFF; color: #000000; }
   }
 </style>
@@ -333,14 +303,6 @@
         </div>
         <button type="button" class="theme-btn" id="hubThemeBtn">🌙 Giao diện tối</button>
       </div>
-      <nav class="level-strip" aria-label="Chọn cấp độ">
-        <a class="lvl-pill" href="https://tranghoctienghan.github.io/so-cap-1/">Sơ cấp 1</a>
-        <a class="lvl-pill" href="https://tranghoctienghan.github.io/so-cap-2/">Sơ cấp 2</a>
-        <a class="lvl-pill" href="https://tranghoctienghan.github.io/so-cap-3/">Sơ cấp 3</a>
-        <a class="lvl-pill" href="https://tranghoctienghan.github.io/trung-cap-1/">Trung cấp 1</a>
-        <a class="lvl-pill" href="https://tranghoctienghan.github.io/trung-cap-2/">Trung cấp 2</a>
-        <a class="lvl-pill active" href="./">Trung cấp 3</a>
-      </nav>
     </div>
   </header>
 
